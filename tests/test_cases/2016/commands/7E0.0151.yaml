@@ -1,0 +1,8 @@
+command_id: 7E0.0151
+test_cases:
+- expected_values:
+    FUEL_TYP: ETH
+  response: 7E80341510300E52574
+- expected_values:
+    FUEL_TYP: ETH
+  response: 7E8034151032B6E4374
