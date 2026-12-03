@@ -1,0 +1,8 @@
+command_id: 7E0.0109
+test_cases:
+- expected_values:
+    LONGFT2: 7.03125
+  response: 7E80341098900E52574
+- expected_values:
+    LONGFT2: 9.375
+  response: 7E80341098CD56E4374

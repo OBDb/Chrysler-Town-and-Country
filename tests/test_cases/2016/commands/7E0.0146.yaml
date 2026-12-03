@@ -1,0 +1,8 @@
+command_id: 7E0.0146
+test_cases:
+- expected_values:
+    AAT: 43
+  response: 7E80341465300C00074
+- expected_values:
+    AAT: 48
+  response: 7E80341465800E52574
